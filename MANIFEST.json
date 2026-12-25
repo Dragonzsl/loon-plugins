@@ -3,23 +3,23 @@
   "plugins": {
     "BlockAdvertisers.lpx": {
       "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/BlockAdvertisers.lpx",
-      "bytes": 15192,
-      "sha256": "1e8a442140550f363ca3c81281500dbbf1de9ff447b7d8325a28165b84d8c9df"
+      "bytes": 14006,
+      "sha256": "073849b5f3b8c4533c6b3fa5c95ab468801e3a55a1e0ec2aaea2b745302870ea"
     },
     "Remove_ads_by_keli.lpx": {
       "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/Remove_ads_by_keli.lpx",
-      "bytes": 11994,
-      "sha256": "86a1a9bd31f55ffc98654f18f6fbd147a4633c03920508c2024cfb6a2db08245"
+      "bytes": 11859,
+      "sha256": "a60d820585f3d5d0e7b4338698167ab9d9a0852182975988c0bf0920c34db694"
     },
     "Block_HTTPDNS.lpx": {
       "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/Block_HTTPDNS.lpx",
-      "bytes": 8917,
-      "sha256": "057ffb9a8a81ed4887b95b3c3fea4a233ed35bb9ab8c1d216353b71e95cb442e"
+      "bytes": 8395,
+      "sha256": "f3f1c865652b0e9dedaf060c68948008d29b333e40db64094c848a877b0f4534"
     },
     "Prevent_DNS_Leaks.lpx": {
       "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/Prevent_DNS_Leaks.lpx",
-      "bytes": 1107,
-      "sha256": "7ff2a0069dd0c4448d54276d225ae7e68a82286f328d04b861ed80a18ccafcd6"
+      "bytes": 1029,
+      "sha256": "966452d073743c186d8ce63bc3357934c28f13bb8212bc70a52c3f539deedef0"
     },
     "Zhihu_remove_ads.lpx": {
       "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/Zhihu_remove_ads.lpx",
@@ -73,8 +73,8 @@
     },
     "PinDuoDuo_remove_ads.lpx": {
       "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/PinDuoDuo_remove_ads.lpx",
-      "bytes": 5660,
-      "sha256": "69ac49c701bb3cb470b3b066b8882bac603b1beac4302802ce286da9398fc2be"
+      "bytes": 5598,
+      "sha256": "af0dbf9cdab2ba02da839b9f7ce210723024482f4bcbcd09cd8a5c80638134ee"
     },
     "miHoYoBBS_remove_ads.lpx": {
       "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/miHoYoBBS_remove_ads.lpx",
