@@ -9,7 +9,7 @@
     "Remove_ads_by_keli.lpx": {
       "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/Remove_ads_by_keli.lpx",
       "bytes": 11994,
-      "sha256": "70cedbfb0ee9132b5876b9c0b2a0b53c2dddb93d21878525c28e85455196111b"
+      "sha256": "86a1a9bd31f55ffc98654f18f6fbd147a4633c03920508c2024cfb6a2db08245"
     },
     "Block_HTTPDNS.lpx": {
       "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/Block_HTTPDNS.lpx",
@@ -750,11 +750,6 @@
       "bytes": 7207,
       "sha256": "c0c08b8978097fecb41a0794a53b0104069ead52f695720b1c3454b8a64177ca"
     },
-    "icon_4725783993ea.png": {
-      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_4725783993ea.png",
-      "bytes": 32686,
-      "sha256": "06c6698557f2206ab7864720d7533a3d4273c90aba49aa8c7d2fb0ad79f6b43c"
-    },
     "icon_7ef7762ef705.png": {
       "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_7ef7762ef705.png",
       "bytes": 6390,
@@ -909,6 +904,11 @@
       "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_7fa0513f8be4.png",
       "bytes": 8404,
       "sha256": "76daa83973993a17224b2a8e5edd039ced48087e7584ddd7dd32174fbf6900ad"
+    },
+    "icon_04ce46af1d10.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_04ce46af1d10.png",
+      "bytes": 12927,
+      "sha256": "1a4330694993f9afe1a0eb5b268eb04a8ce86e099971ac450b4e032639dbd885"
     }
   }
 }
