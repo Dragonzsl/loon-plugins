@@ -7,7 +7,7 @@
 #!loon_version=3.5.1(998)
 #!homepage=https://github.com/Dragonzsl/loon-plugins
 #!icon=https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_1c2e95775d3c.png
-#!date=2026-12-25 19:30:00
+#!date=2026-12-25 20:05:00
 
 [Argument]
 per_filter_video_thread=select, "true", "false", tag=拦截推荐页面视频帖, desc=此项决定是否拦截首页推荐标签下的视频帖
@@ -31,6 +31,8 @@ response if ${url} ~= /^https?:\/\/(?:tieba|tiebac|c\.tieba)\.baidu\.com\/mo\/q\
 response if ${url} ~= /^https?:\/\/(?:tiebac|c\.tieba)\.baidu\.com\/c\/u\/user\/profile$/i then response.json.delete(["url_map", "user_agent_info", "bubble_info", "duxiaoman_entry", "uc_card", "finance_tab", "vip_banner", "ala_live_info", "recom_naws_list", "duxiaoman", "user.consume_info", "namoaixud_entry"])
 response if ${url} ~= /^https?:\/\/(?:tiebac|c\.tieba)\.baidu\.com\/c\/u\/user\/profile$/i then response.json.replace("user.shake_ad_switch.is_show", 0)
 response if ${url} ~= /^https?:\/\/(?:tiebac|c\.tieba)\.baidu\.com\/c\/u\/user\/profile$/i then response.json.jq("if (.custom_grid | type) == \"array\" then .custom_grid |= map(if type == \"object\" then select((.title? // \"\") as $t | ([\"游戏大厅\",\"预约管理\",\"领话费\",\"短故事\"] | index($t)) == null) else . end) else . end | if (.zone_info | type) == \"array\" then .zone_info |= (map(if type == \"object\" then (if (.common_func? | type) == \"object\" and (.common_func.common_func_noraml | type) == \"array\" then .common_func.common_func_noraml |= map(if type == \"object\" then select((.name? // \"\") != \"创建智能体\") else . end) else . end) else . end) | map(if type == \"object\" then select((.type? // \"\") as $t | ([\"commerce\",\"banner\",\"game\"] | index($t)) == null) else . end)) else . end")
+response if ${url} ~= /^https?:\/\/c\.tieba\.baidu\.com\/c\/u\/user\/profile$/i then response.json.jq("if type == \"object\" then (\n(if (.zone_info | type) == \"array\" then .zone_info |= map(\n  if type != \"object\" then .\n  elif (.type? == \"common_func\") then\n    (if (.common_func? | type) == \"object\" then .common_func |= (\n      (if (.common_func_noraml | type) == \"array\" then .common_func_noraml |= map(if type == \"object\" and (((.name? // \"\") as $n | ([\"我的收藏\",\"浏览历史\"] | index($n)) != null)) then . else empty end) else . end)\n      | (if (.common_func_other | type) == \"array\" then .common_func_other = [] else . end)\n    ) else . end)\n  elif (.type? == \"auxiliary_func\") then\n    (if (.auxiliary_func? | type) == \"object\" then .auxiliary_func |= (if (.outside_tools | type) == \"array\" then .outside_tools |= map(if type == \"object\" and (((.name? // \"\") as $n | ([\"隐私设置\"] | index($n)) != null)) then . else empty end) else . end) else . end)\n  else empty end\n) else . end)\n| (if (.user | type) == \"object\" then .user |= del(.user_growth, .pay_member_info, .vip_show_info) else . end)\n) else . end")
+
 
 response if ${url} ~= /^https?:\/\/(?:tieba|tiebac|c\.tieba)\.baidu\.com\/c\/f\/forum\/forumGuide$/i then response.json.delete("hot_search")
 request if ${url} ~= /^https?:\/\/(?:tieba|tiebac|c\.tieba)\.baidu\.com\/c\/f\/search\/discover$/i then reject_dict(200)
