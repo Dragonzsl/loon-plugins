@@ -1,0 +1,16 @@
+#!name=Reddit去广告
+#!desc=过滤应用内推广，阻止NSFW提示。
+#!openUrl=https://apps.apple.com/app/id1064216828
+#!tag=去广告
+#!system=
+#!system_version=
+#!loon_version=3.5.1(998)
+#!homepage=https://github.com/Dragonzsl/loon-plugins
+#!icon=https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_bc9aedb813fe.png
+#!date=2026-10-02 13:57:49
+
+[Rewrite]
+response if ${url} ~= /^https?:\/\/gql(-fed)?\.reddit\.com/i then response.json.jq_file("https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/4b6e4fda51d1.jq")
+
+[MitM]
+hostname=gql.reddit.com, gql-fed.reddit.com

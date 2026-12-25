@@ -1,0 +1,914 @@
+{
+  "repo": "Dragonzsl/loon-plugins",
+  "plugins": {
+    "BlockAdvertisers.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/BlockAdvertisers.lpx",
+      "bytes": 15192,
+      "sha256": "1e8a442140550f363ca3c81281500dbbf1de9ff447b7d8325a28165b84d8c9df"
+    },
+    "Remove_ads_by_keli.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/Remove_ads_by_keli.lpx",
+      "bytes": 11994,
+      "sha256": "70cedbfb0ee9132b5876b9c0b2a0b53c2dddb93d21878525c28e85455196111b"
+    },
+    "Block_HTTPDNS.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/Block_HTTPDNS.lpx",
+      "bytes": 8917,
+      "sha256": "057ffb9a8a81ed4887b95b3c3fea4a233ed35bb9ab8c1d216353b71e95cb442e"
+    },
+    "Prevent_DNS_Leaks.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/Prevent_DNS_Leaks.lpx",
+      "bytes": 1107,
+      "sha256": "7ff2a0069dd0c4448d54276d225ae7e68a82286f328d04b861ed80a18ccafcd6"
+    },
+    "Zhihu_remove_ads.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/Zhihu_remove_ads.lpx",
+      "bytes": 5584,
+      "sha256": "5fdd930290b1b4b96932780e4b8fab02b91f4f08c20e6b1b8ba66f9362364577"
+    },
+    "XiaoHeiHe_remove_ads.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/XiaoHeiHe_remove_ads.lpx",
+      "bytes": 826,
+      "sha256": "b9c71ae376cd5839b0e9dbf0da2b8c435ff2eddc8520485b08dbee5e7782a34f"
+    },
+    "FleaMarket_remove_ads.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/FleaMarket_remove_ads.lpx",
+      "bytes": 6290,
+      "sha256": "bfc59b0b3689c4beee44a813bfc417c9c7146f54d97c531683a716e05ab801a9"
+    },
+    "WexinMiniPrograms_Remove_ads.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/WexinMiniPrograms_Remove_ads.lpx",
+      "bytes": 19577,
+      "sha256": "44517d35ce3f6487c27bafd63e58a9f2134513b1c0f5459f42e5eee9c45e579b"
+    },
+    "Weixin_external_links_unlock.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/Weixin_external_links_unlock.lpx",
+      "bytes": 1010,
+      "sha256": "8a76cc0173e42eb102a8be482d174e8b3534b7e90a1b80e3c26b1496c8ea1c68"
+    },
+    "Weixin_Official_Accounts_remove_ads.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/Weixin_Official_Accounts_remove_ads.lpx",
+      "bytes": 704,
+      "sha256": "0db45cbcc6b5988f517eda111bca6ed6871c0a37ab9b4722843aa6770541ea4f"
+    },
+    "Weibo_remove_ads.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/Weibo_remove_ads.lpx",
+      "bytes": 7780,
+      "sha256": "8977377d726da52f9b6ab264f3ba494b770df88c6ab4ba3cb9657fabfdf44e06"
+    },
+    "MailMaster_remove_ads.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/MailMaster_remove_ads.lpx",
+      "bytes": 1397,
+      "sha256": "3a71385b927bbf00d347dcc43f621e915df3ca830ff5d0675b2a36bff7886f0b"
+    },
+    "Taobao_remove_ads.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/Taobao_remove_ads.lpx",
+      "bytes": 2725,
+      "sha256": "ca67914d53668feb152db92335a4bcd58dc3d27f2e09b0e8bfccaac51cfce8e7"
+    },
+    "SF-Express_remove_ads.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/SF-Express_remove_ads.lpx",
+      "bytes": 1686,
+      "sha256": "1880bfeb87bc2c9f67db83413703aed362dd29268b8667d40788e387520b044e"
+    },
+    "PinDuoDuo_remove_ads.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/PinDuoDuo_remove_ads.lpx",
+      "bytes": 5660,
+      "sha256": "69ac49c701bb3cb470b3b066b8882bac603b1beac4302802ce286da9398fc2be"
+    },
+    "miHoYoBBS_remove_ads.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/miHoYoBBS_remove_ads.lpx",
+      "bytes": 1623,
+      "sha256": "778c07af965be950ab8ee35635fe414eee13c94979407c295f27b59221e3ec93"
+    },
+    "MoeGirlWiki_remove_ads.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/MoeGirlWiki_remove_ads.lpx",
+      "bytes": 818,
+      "sha256": "f5979b6e693897a9733dc365c72108d6f1db57cba0c007d2cca05136032b5214"
+    },
+    "CoolApk_remove_ads.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/CoolApk_remove_ads.lpx",
+      "bytes": 2108,
+      "sha256": "9245b84da4f28507849d6593b3755a216bfd43154be8ef52b328095332af72ec"
+    },
+    "JD_remove_ads.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/JD_remove_ads.lpx",
+      "bytes": 1270,
+      "sha256": "4e93505554798c037035e10f4cdb3faadb45853dd177263f36bd9f36a118236e"
+    },
+    "Node_detection_tool.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/Node_detection_tool.lpx",
+      "bytes": 1039,
+      "sha256": "87d7046a4dddedfb679a94f10cb9c18ad736a81ffdcc4fe7cba526845002b67a"
+    },
+    "DragonRead_remove_ads.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/DragonRead_remove_ads.lpx",
+      "bytes": 1816,
+      "sha256": "0d8955afcd20e4d0733747aa76a06ba77d2a5b1513df56895780a2dfd922e78a"
+    },
+    "Damai_remove_ads.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/Damai_remove_ads.lpx",
+      "bytes": 1183,
+      "sha256": "80c801e667412d6d550384efeaa77ddd5301fe0f4b895e7683158980d52ae6d6"
+    },
+    "NodeLinkCheck.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/NodeLinkCheck.lpx",
+      "bytes": 666,
+      "sha256": "0284407e49e74a5f0709f3a68d324f6945b51cc222d2569ad9ecfd65bb34ab2a"
+    },
+    "Bilibili_remove_ads.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/Bilibili_remove_ads.lpx",
+      "bytes": 7959,
+      "sha256": "7d3a34db7394e9d9b218fca8365dc49f6e2874ad6b6531148f7be06a63805b32"
+    },
+    "BaiduNetDisk_remove_ads.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/BaiduNetDisk_remove_ads.lpx",
+      "bytes": 1395,
+      "sha256": "745cb41ca53ff5c090503052dbe464f4308303351bf8e0d95f397a49c3cd2e94"
+    },
+    "BaiduSearchWebpage_remove_ads.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/BaiduSearchWebpage_remove_ads.lpx",
+      "bytes": 655,
+      "sha256": "5a9409518dc7f619a3b131ab745ac88be2a2c2e05c14b9de6d5548e327e8601a"
+    },
+    "Tieba_remove_ads.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/Tieba_remove_ads.lpx",
+      "bytes": 5143,
+      "sha256": "65702c6205ff87a1983df0d99e8976dc21202cd4f354629fdc1bd8906c68d6e5"
+    },
+    "AliYunDrive_remove_ads.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/AliYunDrive_remove_ads.lpx",
+      "bytes": 1241,
+      "sha256": "1cba1add67bf47274e53f9c53d868467ddbd2d8b51f172b86f714aed77d27be4"
+    },
+    "YouTube_remove_ads.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/YouTube_remove_ads.lpx",
+      "bytes": 2408,
+      "sha256": "17f095422f9f1b5f835049c5a22078e99ddcd36a8ac39e96aeec41e37b34445c"
+    },
+    "Sub-Store.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/Sub-Store.lpx",
+      "bytes": 1285,
+      "sha256": "224ad44715bbe70051b51089dab82244216ed184720962db962d7527f0805c13"
+    },
+    "Spotify_lyrics_translation.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/Spotify_lyrics_translation.lpx",
+      "bytes": 2407,
+      "sha256": "c289203015c0df243d58f336fad7a2981239e514784e467400790d19b2004dd9"
+    },
+    "Spotify_remove_ads.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/Spotify_remove_ads.lpx",
+      "bytes": 1553,
+      "sha256": "ba1d1e44ed84b75259136582e16de5896711b5563b65406944160caefb8c7344"
+    },
+    "Reddit_remove_ads.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/Reddit_remove_ads.lpx",
+      "bytes": 610,
+      "sha256": "996ad6b4d7e12b0456735c31f76a4ea2ce42bf65bead26a4429a55561a1b5fac"
+    },
+    "BoxJs.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/BoxJs.lpx",
+      "bytes": 762,
+      "sha256": "09f9e57a600d87afae108362f4e1ca5eac5e5456285817d0b2f6bc211cd44a19"
+    },
+    "AppleWeatherEnhancer.lpx": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/plugins/AppleWeatherEnhancer.lpx",
+      "bytes": 3140,
+      "sha256": "14727543b5bad08141dc6b6a46c7c208727889e48cc5b45edc88429fdb2d7e06"
+    }
+  },
+  "assets": {
+    "332c8519db6b.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/332c8519db6b.js",
+      "bytes": 86431,
+      "sha256": "f0ed6a3b7dba3365969e6b36b621e13f0feb17f1eef6794ba9a36d0413d36d50"
+    },
+    "4b6e4fda51d1.jq": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/4b6e4fda51d1.jq",
+      "bytes": 856,
+      "sha256": "55ff9cba1efa934421f4a9cf2afcc100e43efd5eb557115b8764fc39ae0ca99c"
+    },
+    "c7b44467a539.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/c7b44467a539.js",
+      "bytes": 63462,
+      "sha256": "ef48000219d2fd0b6a20fdaaf2b72d968cefc90f826d2339d166c9395144273b"
+    },
+    "e9e7e0339908.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/e9e7e0339908.js",
+      "bytes": 90274,
+      "sha256": "16de65b5ea3c13ecd283e22d88772082e6a26ac8d229d5b6e8c6a4cbafeab594"
+    },
+    "51c04062f646.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/51c04062f646.js",
+      "bytes": 631426,
+      "sha256": "cc152dab19706137b133465c8168b2f3903b76b23e815d35ea77cb8f91b081a3"
+    },
+    "286dfb119f9e.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/286dfb119f9e.js",
+      "bytes": 2487,
+      "sha256": "fb593d74f694aacc3a4a376333ba8e57eda3f4dd21c454a938185132b3fd9d5c"
+    },
+    "66fc4d0cf94f.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/66fc4d0cf94f.js",
+      "bytes": 5131,
+      "sha256": "e8e4f0e81525d314a7bc6af0fa45600b7d49b098f71f53ab36155d9ebd327ba7"
+    },
+    "949b55794e9c.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/949b55794e9c.js",
+      "bytes": 97577,
+      "sha256": "2ab9006be369e1083072ec49f4163245d8c385b0f3acc40910c2922454ebbd78"
+    },
+    "33da55f7ac92.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/33da55f7ac92.js",
+      "bytes": 145,
+      "sha256": "dc9a1915eed8f6f760a8f3a03f5e2f5a0f346373693ae4ac2e0c5dbd90fd46b3"
+    },
+    "a626f9185692.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/a626f9185692.js",
+      "bytes": 1169,
+      "sha256": "8453c73e9412fd99396afbfea14e7d26c46936da1650603b6f2433cda18cbf2c"
+    },
+    "f20c5517da22.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/f20c5517da22.js",
+      "bytes": 52437,
+      "sha256": "fcb52c0407ecb5a8ef5221f94dfb582afabd6c6ac132bad8f4b7e3deb1398bfb"
+    },
+    "5d6add7bb8ff.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/5d6add7bb8ff.js",
+      "bytes": 10060,
+      "sha256": "0c8af0f19c6014633f0255f53f5426c96f019b6c9db542470c922d66b765975f"
+    },
+    "b2318b2ac40d.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/b2318b2ac40d.js",
+      "bytes": 14906,
+      "sha256": "d210658016f6bb97cc485456c515f06fef7ffeee1547bff3343219e569aae33b"
+    },
+    "12c021559d4a.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/12c021559d4a.js",
+      "bytes": 22473,
+      "sha256": "ad26edffe5bccc6bfa8121037b3ba1fe59a21254091511b3461c252a577403ce"
+    },
+    "d5a84f5cf6a9.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/d5a84f5cf6a9.js",
+      "bytes": 16183,
+      "sha256": "75a7755b18b6fd7fb403f19df5cc3ac7894fb1ffd078715d6fcb067f286f2855"
+    },
+    "01e46aca44b3.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/01e46aca44b3.js",
+      "bytes": 8384,
+      "sha256": "8ddb65f8e9aef5bf35f760efa56ba248bdcc46724d585f3deac27e8cdc6b3d6e"
+    },
+    "4785dc755370.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/4785dc755370.js",
+      "bytes": 8021,
+      "sha256": "26ab5b07fc1dcb07c694c48f124dc3b489f4fb1dd270828530fe298f131339ba"
+    },
+    "4bf88b80aa6d.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/4bf88b80aa6d.js",
+      "bytes": 7941,
+      "sha256": "f1edc9af5a65f612419f88f1e369961b53616be50b777cf76b773943b510853e"
+    },
+    "6d726261c90c.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/6d726261c90c.js",
+      "bytes": 7854,
+      "sha256": "23392fc58d629c6efd3b778b8d3a46518099a3424013898baaf403c8677d7c16"
+    },
+    "b31b87c545af.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/b31b87c545af.js",
+      "bytes": 7930,
+      "sha256": "6ced0c81fc1729c4185e2b3d1c0b20313a1cc07a4eaf9be810cc37d906af9dae"
+    },
+    "89665774df06.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/89665774df06.js",
+      "bytes": 7936,
+      "sha256": "5a269f7d695cd6ab6fe9df7f0e384f055121489ad48e738874fbb433704de491"
+    },
+    "cf0caadc8324.json": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/cf0caadc8324.json",
+      "bytes": 84041,
+      "sha256": "53803a25decb25107d63982bf0fce13e3fbb8cdd35e975a8375199651791c06d"
+    },
+    "0e9602d9f2f7.json": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/0e9602d9f2f7.json",
+      "bytes": 33811,
+      "sha256": "a4b27d9a9cb1242faa7d7b717784cee0e971a4cf4f7c863df0907b043d83c264"
+    },
+    "0a33d0a99852.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/0a33d0a99852.js",
+      "bytes": 6624,
+      "sha256": "071501572cb154ee55f834f78c7ad6677caebcc55619ae28a03f6375315a162d"
+    },
+    "a1e5279276f8.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/a1e5279276f8.js",
+      "bytes": 2979,
+      "sha256": "d1a76a3e667786913078cb00775dfa01ef6dbcc6a473cb398bcbfb02e8ee7de1"
+    },
+    "65376516e0d3.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/65376516e0d3.js",
+      "bytes": 19736,
+      "sha256": "11a7bab79147a1ff287157d2ee1f6518e9cf5bb7112e31da5131bf23a2927309"
+    },
+    "375eecc3fed9.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/375eecc3fed9.js",
+      "bytes": 19268,
+      "sha256": "30fbd3001671beb349190fe0214b1a23f4628fec922ece2227247b2f31170d09"
+    },
+    "b82ace166fde.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/b82ace166fde.js",
+      "bytes": 765,
+      "sha256": "a1d547777bfb0ac47afe633783559a4925a19540e3b9f5d8953dc861a2fffe8e"
+    },
+    "89c34c433443.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/89c34c433443.js",
+      "bytes": 21715,
+      "sha256": "077fcde6e6b8b201a68576fb68da959a381464b026ec52f740f9c42daa8da1aa"
+    },
+    "a3b1818ad641.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/a3b1818ad641.js",
+      "bytes": 33693,
+      "sha256": "f5aef679a6771b11e8a9ba6c69f01d99b30ae937fce6b8498a96e444ff43294a"
+    },
+    "2d1aa08196b6.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/2d1aa08196b6.js",
+      "bytes": 15632,
+      "sha256": "a495149d183ba7ac1bf1b70ae0842143882e4346715dcefbcc3f77ad12a31d0a"
+    },
+    "1c2bae5e9b52.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/1c2bae5e9b52.js",
+      "bytes": 10731,
+      "sha256": "1965b508df417ca40c52ff2f472cc53360b67d4c2fee9a51afc613a3d07f4c8f"
+    },
+    "db01b85911fe.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/db01b85911fe.js",
+      "bytes": 7186,
+      "sha256": "a5f4cfd45393abe0838c432b57fb0c9a272ccbc7788e27eb0377b907d61ebc21"
+    },
+    "e0d69b58d903.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/e0d69b58d903.js",
+      "bytes": 10356,
+      "sha256": "1555853fac5929864972dc66e96628fd8af8486cd4a07fa163f8f084d698df17"
+    },
+    "1d1fc0b581da.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/1d1fc0b581da.js",
+      "bytes": 24064,
+      "sha256": "9c9b014dd1247e80a7639675cc1df62ed468e52f118ccc1ca64ce4fc05041cb9"
+    },
+    "07d285b61bb8.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/07d285b61bb8.js",
+      "bytes": 19579,
+      "sha256": "149d53f4bd92eaa50678c04a5d35be68ee5573e10c6e9b5317f0d602a476e9a1"
+    },
+    "77de3d80c072.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/77de3d80c072.js",
+      "bytes": 26739,
+      "sha256": "d89c064a84fb3e17e19eac30dbe39969dc321b57ff1a485fb526ec785fc431a7"
+    },
+    "a2846b26fbb9.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/a2846b26fbb9.js",
+      "bytes": 1587,
+      "sha256": "f27faa256a5f464142c467fef470a5f8a52f12cfa7c4da757a36cabd79737d0c"
+    },
+    "267d714b400f.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/267d714b400f.js",
+      "bytes": 89770,
+      "sha256": "21dc2ffeef61c15682ae25a4c7f478ae8706bbd452babf7bc15c28e6cefc3bb6"
+    },
+    "c5f324a386e5.json": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/c5f324a386e5.json",
+      "bytes": 23863,
+      "sha256": "3d3994a28ff1debc2da9df03635fe0411c407b65f605f7627b97d44c0dcd34ee"
+    },
+    "c533941ec74c.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/c533941ec74c.js",
+      "bytes": 10520,
+      "sha256": "700f3c9567fa6dcc818eda97ca579c886316af9b750673c4e6e55ef5bc1e3846"
+    },
+    "b959d6b55171.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/b959d6b55171.js",
+      "bytes": 11726,
+      "sha256": "4972cd33e5a1c861d8becbf52d1772208a93c95b0a73fe6ac0f4d8908974f804"
+    },
+    "ccdbb21efb0e.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/ccdbb21efb0e.js",
+      "bytes": 3313,
+      "sha256": "b77db95d9aea45ba23ccaec03ef57522b2fc6c5f5dab51347c292d7851e29cd5"
+    },
+    "ecc32a443f53.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/ecc32a443f53.js",
+      "bytes": 13764,
+      "sha256": "a00c8a2d2cfe74f4dc4b6dc1543d34d76a945a3ecc1927d555741c4cf00e1303"
+    },
+    "4faf60f207f2.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/4faf60f207f2.js",
+      "bytes": 20531,
+      "sha256": "5bf3af6f97c8ad6e868d1bff027fdb80435bb15654fb5bc71f0228d36f5158bc"
+    },
+    "492d814464ba.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/492d814464ba.js",
+      "bytes": 1495,
+      "sha256": "ac6c40f6b7e325d2be7ae46b27aaa7144dc5d2c8b2d0bb2fa17d015096d1303c"
+    },
+    "1db8256115b8.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/1db8256115b8.js",
+      "bytes": 14269,
+      "sha256": "c5477a0b97f10ddd7d2cad6b969279e890a5a548e07b04e153e0de7a42730cc2"
+    },
+    "a1b7b2167b73.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/a1b7b2167b73.js",
+      "bytes": 4061,
+      "sha256": "a013b8912788b5c753dddf8fd6dc379c3198f7fa591efe675b1d2516d198b1cf"
+    },
+    "2fd672fe414b.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/2fd672fe414b.js",
+      "bytes": 3086,
+      "sha256": "05c9b56cd759df42556ecdf964100951f8a39286fef9fb432ed5aa2fda79254e"
+    },
+    "a23949deac57.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/a23949deac57.js",
+      "bytes": 19939,
+      "sha256": "a6e430ef8ba1cd8cc5aba3ffc0a5960ce11ec7b08dbfeaf774be3edc577d9222"
+    },
+    "a4387d137ac7.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/a4387d137ac7.js",
+      "bytes": 10063,
+      "sha256": "f4da18928f828091c6b798eb2674af829fdf8ec11a8a9eefcb9e5658d25ccccc"
+    },
+    "85950e19dea8.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/85950e19dea8.js",
+      "bytes": 10471,
+      "sha256": "f09a6687a62b270340d9e5b65f5f7e5949a273e29ac1682f69615d5dd0f11c60"
+    },
+    "678be082884a.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/678be082884a.js",
+      "bytes": 70083,
+      "sha256": "799f52e51ec939f749a35dac5f45c5546ba6e2a153ef63fed1be3239fdc2b937"
+    },
+    "32564f57d5a2.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/32564f57d5a2.js",
+      "bytes": 5470,
+      "sha256": "768ebfd38c2c1cd410b44968ddcf5bc2acaa2ec86286e400b18313dbfdabe8eb"
+    },
+    "9ea23e35e9aa.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/9ea23e35e9aa.js",
+      "bytes": 2549,
+      "sha256": "4cd42027aa788aceec5bdd98f66acfd8c0d42f4188cfe372da8fc504bb89d855"
+    },
+    "165186da0675.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/165186da0675.js",
+      "bytes": 9202,
+      "sha256": "4b19ff60fc8b69d54d99ac0495c9e3b7e1a484585563d78b18c4e13d29590b86"
+    },
+    "ecf52b60159f.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/ecf52b60159f.js",
+      "bytes": 60298,
+      "sha256": "e3623683a0ccc3c875ff246ffeb40f0fd47152e86121c4a538f7d3a7baeebbb3"
+    },
+    "e9998df0a2dd.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/e9998df0a2dd.js",
+      "bytes": 21308,
+      "sha256": "a4d816107d557324bc9b370746497be56ca1d1c41e341a0b5637241922b998f8"
+    },
+    "cfede192348f.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/cfede192348f.js",
+      "bytes": 5280,
+      "sha256": "92b403bc24c5ae93c3c0aeb771e31e1fa52ae58ff702cdabd46a81835e91d66e"
+    },
+    "1737177c2b3d.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/1737177c2b3d.js",
+      "bytes": 13025,
+      "sha256": "e5bc3fae007e7bfb491ecd7a709ab22bcbb5e2cf16dd614514c9e9987683860c"
+    },
+    "2c9b07b1b8c2.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/2c9b07b1b8c2.js",
+      "bytes": 9122,
+      "sha256": "b25583647bef0dc3516c0d6c66dcbdc663cc30f4f2954ed818fce25bc69d7567"
+    },
+    "036fab5546b6.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/036fab5546b6.js",
+      "bytes": 11277,
+      "sha256": "7cdeea544f8e0d5458932bab4d63c0c34f8f1c60f13335dc3b4e2f4336e04e1b"
+    },
+    "d427db6a4372.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/d427db6a4372.js",
+      "bytes": 70554,
+      "sha256": "15ad868edda76edf731a33f6a1be1942f179e0c50e631a93a76cce4978b9c40a"
+    },
+    "8269c116caa7.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/8269c116caa7.js",
+      "bytes": 2295,
+      "sha256": "540193ab2f4ab7774007140bb0f796016818c8ad90e4fafd62bc8075a1a391c4"
+    },
+    "d646ab3f97e3.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/d646ab3f97e3.js",
+      "bytes": 2798,
+      "sha256": "a89b665be497d7e1c70624cbe7c117d01c6a690cfcdc7814e3da52ef9e87296a"
+    },
+    "db0d97d6ad9d.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/db0d97d6ad9d.js",
+      "bytes": 2250,
+      "sha256": "220c26cebf790e780b3058c33531c1ac20366b7cec32cd2dcfc01fc31b31ee79"
+    },
+    "c0da7ab56b74.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/c0da7ab56b74.js",
+      "bytes": 15260,
+      "sha256": "ee527650fcbcaf9102481933a6377b571f0b7b54ad9d5031df3b371f89b8bbf8"
+    },
+    "a5819b4ce17b.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/a5819b4ce17b.js",
+      "bytes": 2074,
+      "sha256": "30f5181408c59e9d2d3203bee4c1bec715ef796791ea8b54a3fa8d7f019be868"
+    },
+    "1b288e187923.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/1b288e187923.js",
+      "bytes": 2033,
+      "sha256": "e6d1e9c0cc8ceeb9f604b19c49bdbe7721e60835a6b93ab4935e7dae5c489a58"
+    },
+    "8b4cb4eb16ae.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/8b4cb4eb16ae.js",
+      "bytes": 8390,
+      "sha256": "b7d437a961e70af8d61817523b329caf526029a76837f4511f6b08df9d282019"
+    },
+    "b8e0629442bb.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/b8e0629442bb.js",
+      "bytes": 16432,
+      "sha256": "8e1e250de9851d5bc666c76a9fa0c6a985782071df8f50cb01753d4a6f82721b"
+    },
+    "fc1cf11e59cf.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/fc1cf11e59cf.js",
+      "bytes": 11088,
+      "sha256": "f7cba8157dc2167f4d0069bbfaa7d150acd147854ddcb3ee73865bd3123f4803"
+    },
+    "8e5de4a78880.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/8e5de4a78880.js",
+      "bytes": 72363,
+      "sha256": "a6ed79c4bcc2bf88b233d12ed3922bec01eb8616c1d4cfb7809790b0e2ccef62"
+    },
+    "87d26c595385.json": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/87d26c595385.json",
+      "bytes": 19606,
+      "sha256": "8d21560845f743d8b2f8a42939703b587ce62aa0a1ab90414478f6a3269f85b0"
+    },
+    "75ec482711ec.plugin": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/75ec482711ec.plugin",
+      "bytes": 522,
+      "sha256": "1191d5ab4e5081ffc03f194facf6210325a86315ab8a419167a44ac132b4a71d"
+    },
+    "64c19af2a78f.conf": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/64c19af2a78f.conf",
+      "bytes": 213,
+      "sha256": "55542e42f89d14e41a2990e160266e22a35c677fc5f40eb723b578b8f5889bd1"
+    },
+    "abb69653fec6.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/abb69653fec6.js",
+      "bytes": 91,
+      "sha256": "ab1ca9af4dd9b294f585335856de51d6df2b61c31d9a3d1982a5b091355da25a"
+    },
+    "ee2a0c3966fc.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/ee2a0c3966fc.js",
+      "bytes": 345,
+      "sha256": "63860d8f71ec3da632650ccbd48bb922d2a65b99d04cd7021e85415b4008bbd5"
+    },
+    "31ea5548d3c8.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/31ea5548d3c8.js",
+      "bytes": 1204,
+      "sha256": "4909ecde19541ad5e83be296e87eab83e62ede4e710fceee3d59dc4cf11f3e38"
+    },
+    "80c6ab7f14d2.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/80c6ab7f14d2.js",
+      "bytes": 19427,
+      "sha256": "521a3974d1a485daf5750bc7b986ee5b64325480ed80da2e7d90265f4ad57090"
+    },
+    "016617a40788.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/016617a40788.js",
+      "bytes": 604415,
+      "sha256": "3de8776a9e1d37f64c6ae8e5f402e5ae797f8d2caac328e431f841297ac11eaa"
+    },
+    "b6d9e3fbac14.jq": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/b6d9e3fbac14.jq",
+      "bytes": 2001,
+      "sha256": "69b4b2129be425dfa26fe7f06786a8710129c2ce5702fdcd36d90f842aea4dec"
+    },
+    "9d2b3fcf2e7d.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/9d2b3fcf2e7d.js",
+      "bytes": 88,
+      "sha256": "c765215071712fa0c0c0ef3719263fff81d4a1ce0189f8bc0861aa721657a44c"
+    },
+    "4544b34f3088.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/4544b34f3088.js",
+      "bytes": 60262,
+      "sha256": "0f9844086576c24eaae65dfa412a762bddbfc27333c17ca812ae4e35f24b9673"
+    },
+    "2c0685524d4b.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/2c0685524d4b.js",
+      "bytes": 63873,
+      "sha256": "efcedfe72a613b314609f2ed82ea716d821d5c1d7db15012fe4ead218b3fc5a4"
+    },
+    "4a88ec4a1f49.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/4a88ec4a1f49.js",
+      "bytes": 3181,
+      "sha256": "3ccb2093683d84a0085a24506fb04d3ac87713e8e1bade764711816e8908d903"
+    },
+    "7dc788bea635.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/7dc788bea635.js",
+      "bytes": 1322427,
+      "sha256": "5818bc626d203a6bcedbe82d84a87fb25d0d917f78457beb2aa60ac5f48dc2b9"
+    },
+    "f51e39bc686f.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/f51e39bc686f.js",
+      "bytes": 25548,
+      "sha256": "06e955266ac6cc534e56737cc991dc00539965c27f534b9947a3471064237d14"
+    },
+    "7a0edf265785.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/7a0edf265785.js",
+      "bytes": 6827,
+      "sha256": "c029c4151fe73b3a6f660d0933393d1b6afd1969651f01a88d5a357abfdd7cb4"
+    },
+    "a865224c9fd5.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/a865224c9fd5.js",
+      "bytes": 145,
+      "sha256": "3d57d6ae9070934eef3513e2a4b640fad9dd5076fbbc6c471994bd3d790068f1"
+    },
+    "71d8a7305194.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/71d8a7305194.js",
+      "bytes": 566732,
+      "sha256": "879d022f761667e7a35c71d059a351b8e7f75ecc7e4e4b359eee1fe51a6b7ce5"
+    },
+    "f8b289d57bc2.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/f8b289d57bc2.js",
+      "bytes": 44151,
+      "sha256": "ff3c257249fa175304658103410abf3b9c75d6ba94f957542646d237b6998cdd"
+    },
+    "3f316140af8c.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/3f316140af8c.js",
+      "bytes": 44024,
+      "sha256": "3ecca15e06e76a31720092c581180f648ef2c45e494644941ba985c878efbb26"
+    },
+    "975c2dd486d7.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/975c2dd486d7.js",
+      "bytes": 38564,
+      "sha256": "d818e8fe704514e5a091d536095ef67dcea5c1cdb8f337f7616aae71e40ecf00"
+    },
+    "aeef1af1652a.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/aeef1af1652a.js",
+      "bytes": 1333524,
+      "sha256": "e7bfcaf78bc4ec2354e8a545211f8794f3137e8a91eea5cd7be7386cdf3a2f09"
+    },
+    "b23b7383eeab.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/b23b7383eeab.js",
+      "bytes": 9389,
+      "sha256": "198cb5869d9710c56ed1945156c8f6227fdf9d19da38ee1c8870f4d72f26c6c8"
+    },
+    "104213567b9a.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/104213567b9a.js",
+      "bytes": 99,
+      "sha256": "e25457f43eacfbf27ca8229445e69f60f7562ece723b5ebaf07969c0ebf75e1c"
+    },
+    "6ce1e2e1daf9.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/6ce1e2e1daf9.js",
+      "bytes": 653991,
+      "sha256": "8d93f76a8e58f6073e857f6e11750a9e5ebef9d7bc11fa12d18a2d95365841f9"
+    },
+    "733d96011473.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/733d96011473.js",
+      "bytes": 356,
+      "sha256": "a10131a49267ce2cdd17c7c4d783eb64c8aa943b83ee4dcadb846ccd2c4bbb1b"
+    },
+    "1f981d779a69.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/1f981d779a69.js",
+      "bytes": 97459,
+      "sha256": "d155c2116d8a3c4898dad1ae44e2ee8620d43b617002126c02246d89dd523c85"
+    },
+    "55a06eb36723.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/55a06eb36723.js",
+      "bytes": 113446,
+      "sha256": "f2a689c7f1f29bf57309f73faf05f6d5b8b1f3de5d8033247b21f41b82ec3e89"
+    },
+    "af71f5ecb6f9.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/af71f5ecb6f9.js",
+      "bytes": 84,
+      "sha256": "bd0f4e67ae73fdd083b10c1e802912d8c9ade1b2b14a0dead865d7af0b90d991"
+    },
+    "336ea150fbef.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/336ea150fbef.js",
+      "bytes": 56702,
+      "sha256": "026ccd766a53f744c2bf2aad93c4deb6f207defe4daf973178bb3e4193c997fb"
+    },
+    "6cc8c602362a.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/6cc8c602362a.js",
+      "bytes": 1283898,
+      "sha256": "264d52d7e56650e45588b953b8facb00ab84502b833a3ddf8c4e4ee394d26307"
+    },
+    "9b5cb04cf0c9.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/9b5cb04cf0c9.js",
+      "bytes": 133100,
+      "sha256": "ecf205faede66846c323594fe6b3cdd551b19bd352f07f9e0cea4b5d9abe446d"
+    },
+    "e9089b3bf102.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/e9089b3bf102.js",
+      "bytes": 132973,
+      "sha256": "f98483d5f5017514f82502253c0db5ce2d4ffb7839887aa2cadc22666f5a7f12"
+    },
+    "9eade4c0f134.jq": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/9eade4c0f134.jq",
+      "bytes": 7635,
+      "sha256": "e99d5ea7038cb973996a04fde3cd9a2840dbba6dcfbfb437c00cb383f53fda2f"
+    },
+    "2980e4719f40.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/2980e4719f40.js",
+      "bytes": 106,
+      "sha256": "8664e7a22b21aaa8546ec167e3a43fee7ebd2c00552a126212720b09a4819bf8"
+    },
+    "e82aeb26854b.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/e82aeb26854b.js",
+      "bytes": 23070,
+      "sha256": "a135cb358571270371159b1c1539e555f51c7e53d6531afc6b3687796df0b0d4"
+    },
+    "f08bc464569e.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/f08bc464569e.js",
+      "bytes": 240960,
+      "sha256": "e7c75725d67c4e8f78d3fdc003481762a377c624ae89bba64b23b2cb5ea9f342"
+    },
+    "441bb58372ae.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/441bb58372ae.js",
+      "bytes": 498,
+      "sha256": "5d6f163842ce53eb034fa01c244f6482fedd2f5d56b7c206c25d6f11c21e805f"
+    },
+    "25ba0e7bee71.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/25ba0e7bee71.js",
+      "bytes": 5128,
+      "sha256": "90669adf74e7989878d6097c36b6db531cdc531c67da0fafb3ecf4be3ae1afcf"
+    },
+    "7aa684462302.js": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/7aa684462302.js",
+      "bytes": 196,
+      "sha256": "2208e4945d8781e5bc9d20a436fc141629a7e4dc9fd516f9fe917196010cf5bc"
+    }
+  },
+  "icons": {
+    "icon_bac25e21c514.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_bac25e21c514.png",
+      "bytes": 7207,
+      "sha256": "c0c08b8978097fecb41a0794a53b0104069ead52f695720b1c3454b8a64177ca"
+    },
+    "icon_4725783993ea.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_4725783993ea.png",
+      "bytes": 32686,
+      "sha256": "06c6698557f2206ab7864720d7533a3d4273c90aba49aa8c7d2fb0ad79f6b43c"
+    },
+    "icon_7ef7762ef705.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_7ef7762ef705.png",
+      "bytes": 6390,
+      "sha256": "cf817335c9f8b89ac04a28f74d5d219c979ea566f1993c69623c50c54fb099c6"
+    },
+    "icon_abf7a6ebbe77.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_abf7a6ebbe77.png",
+      "bytes": 12102,
+      "sha256": "acaff85486ea93ac2d2979f59d97d1ac624db871f32a5785acfd397204c8e0ad"
+    },
+    "icon_ccee86e97b3c.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_ccee86e97b3c.png",
+      "bytes": 8145,
+      "sha256": "5a4b4576e7823e9f850e49fda2078975902e3fdef28983c20b8ce1c5a46dd28d"
+    },
+    "icon_30d1c0ffbf1f.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_30d1c0ffbf1f.png",
+      "bytes": 4600,
+      "sha256": "9b8223f67f1575337ac31d7a426fc498c894b2a8e74ce5d1e44494d3b75678d2"
+    },
+    "icon_98d763c82a8a.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_98d763c82a8a.png",
+      "bytes": 7156,
+      "sha256": "221c420b7865e71fb7f9e344e60e1bcc8bb61a39a8c8229c5786ae5bfbd532a7"
+    },
+    "icon_50839e9ba5b7.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_50839e9ba5b7.png",
+      "bytes": 5483,
+      "sha256": "ee2690923d094a1a05cb2e0e7836f94a9e9a9ada390e729d374ee59d1f10b6b0"
+    },
+    "icon_37ffc798b6dc.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_37ffc798b6dc.png",
+      "bytes": 8358,
+      "sha256": "c3c9684a96cd3f44f19399fd178d2a503890bd5fe53471087d380a92b8438b01"
+    },
+    "icon_5e672e4b3ece.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_5e672e4b3ece.png",
+      "bytes": 11207,
+      "sha256": "da0322f4715e301fc786086bc2fb1b25dc692d86b5bf19e9443027b49fd67a73"
+    },
+    "icon_fda6760ddef1.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_fda6760ddef1.png",
+      "bytes": 5186,
+      "sha256": "4212d92a893ac1c23596b005bc7058fa28eaeceb9d94826594fb2751a9321f3f"
+    },
+    "icon_a60bd5ce5a4b.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_a60bd5ce5a4b.png",
+      "bytes": 9961,
+      "sha256": "577e68d916ec72d4b6b44dfdab3247c1fc8c22d92184f52bdf86c2a99462dc0e"
+    },
+    "icon_d63da92d08df.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_d63da92d08df.png",
+      "bytes": 5442,
+      "sha256": "2010b6de16072888a1bc065b503933b139ca6291b892e2b25f00391451ac854c"
+    },
+    "icon_ebd46a3217b3.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_ebd46a3217b3.png",
+      "bytes": 10907,
+      "sha256": "9faa71661431fde871615c72f2804ac8a2a330c8c01411d05787447fce3703df"
+    },
+    "icon_5769ec9193c8.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_5769ec9193c8.png",
+      "bytes": 10835,
+      "sha256": "2cee294fe252d7db98cec84a2095b1158d153c04fb3ed4ab78a54a8149f8d287"
+    },
+    "icon_2232c1d44eaf.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_2232c1d44eaf.png",
+      "bytes": 19392,
+      "sha256": "fd55b6ee33a70022a20c564b886ba9a9d0adf51f1fc716685eafaad5191cd3be"
+    },
+    "icon_aed3b7f61287.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_aed3b7f61287.png",
+      "bytes": 6551,
+      "sha256": "32af03d7d2fea4be4cc0451c15904bd2177cfc6cf95ab13e0797bea0837da026"
+    },
+    "icon_9ee2a46f6e4c.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_9ee2a46f6e4c.png",
+      "bytes": 7636,
+      "sha256": "b0fd94c3591e4b9d3334aa662eca66eda38898361dde00d9d9d791876d7c9caa"
+    },
+    "icon_95070ae7626f.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_95070ae7626f.png",
+      "bytes": 4221,
+      "sha256": "cd724b18706aaa6bbffa8ce81a70661a9ee21e7143fd556f3367a6942d7ff923"
+    },
+    "icon_232beef91b31.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_232beef91b31.png",
+      "bytes": 11194,
+      "sha256": "c5921a39761173525002839d3fae26e7bf72055f12b14e7f0c99ee6955e73398"
+    },
+    "icon_e0a8e9fe9ccb.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_e0a8e9fe9ccb.png",
+      "bytes": 9944,
+      "sha256": "031937d7556f0d921f02c8024786d701a45d33264b5b04d460f34c4af02b8186"
+    },
+    "icon_5c076254cc24.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_5c076254cc24.png",
+      "bytes": 9008,
+      "sha256": "86543664fa757b5d9ae66c332896fa9a57ec4ea5165156d8f6b596aaef00cdd1"
+    },
+    "icon_331ffe7a5bcd.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_331ffe7a5bcd.png",
+      "bytes": 10153,
+      "sha256": "2f8fe8e41fe2b5fd3ffdbc9a8dbf38da1fe63710339562960d84cc2cea54d315"
+    },
+    "icon_bdaa449327f0.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_bdaa449327f0.png",
+      "bytes": 8006,
+      "sha256": "6854e15ccf7895c24fd64e3fa5ec1a291c0543a782333d98ca153dab9dc3d691"
+    },
+    "icon_b627b50a9ea0.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_b627b50a9ea0.png",
+      "bytes": 7024,
+      "sha256": "aca555265aee7f3d89d169336f6f9536b9cc5ae1aff8998f699839219adf25dd"
+    },
+    "icon_1c2e95775d3c.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_1c2e95775d3c.png",
+      "bytes": 11255,
+      "sha256": "067c89f6785e0fe2271779d4b2988c3da0c9fb58b593954cb03c27bda4bb561f"
+    },
+    "icon_c38609ff21cf.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_c38609ff21cf.png",
+      "bytes": 12924,
+      "sha256": "6d1d87a92c9ca62cb34da2cbae49e2dec80e81bd0ee3d07b856cbcdd98134478"
+    },
+    "icon_e9ba10d0e495.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_e9ba10d0e495.png",
+      "bytes": 3897,
+      "sha256": "86fb46d7bdf6e14d9e62f94fc04b0126b4233231495cc5e4d77934656b931b41"
+    },
+    "icon_fabeab769581.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_fabeab769581.png",
+      "bytes": 16149,
+      "sha256": "ce5ad121a500baad59016c3677304f3e2b6061efc6f14274effe12aa657a67eb"
+    },
+    "icon_b716ff445ee5.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_b716ff445ee5.png",
+      "bytes": 8172,
+      "sha256": "3e17ce2b2861dee8bde98bf31ec0140f486fc1052a63ba5938945f498dcc0bd2"
+    },
+    "icon_bc9aedb813fe.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_bc9aedb813fe.png",
+      "bytes": 9443,
+      "sha256": "104905641b89554e8b2aaa1f32936ac48f2bee6086715dbb6509bb4772b891b1"
+    },
+    "icon_c463ee91093e.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_c463ee91093e.png",
+      "bytes": 4944,
+      "sha256": "862a2b2196c884bbcd2e6677182d402af7f6663b480d1bffafe7e4144da92377"
+    },
+    "icon_7fa0513f8be4.png": {
+      "url": "https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_7fa0513f8be4.png",
+      "bytes": 8404,
+      "sha256": "76daa83973993a17224b2a8e5edd039ced48087e7584ddd7dd32174fbf6900ad"
+    }
+  }
+}

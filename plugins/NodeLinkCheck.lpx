@@ -1,0 +1,13 @@
+#!name=代理链路检测
+#!desc=查看目标节点的代理走向，在插件列表中点击此插件上的链接查看使用方法。
+#!openUrl=https://github.com/Dragonzsl/loon-plugins
+#!tag=节点检测
+#!system=
+#!system_version=
+#!loon_version=3.5.1(998)
+#!homepage=https://github.com/Dragonzsl/loon-plugins
+#!icon=https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_5c076254cc24.png
+#!date=2026-10-02 13:57:49
+
+[Script]
+generic then script("https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/975c2dd486d7.js") with tag="代理链路检测", img_url="link.circle.system"

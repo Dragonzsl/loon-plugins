@@ -1,0 +1,15 @@
+#!name=节点检测工具
+#!desc=适用于Loon的节点检测工具，可进行地理位置、节点解锁、入口落地等查询。请在所有节点页面选择一个节点长按，出现菜单后进行测试。
+#!openUrl=
+#!tag=节点检测
+#!system=
+#!system_version=
+#!loon_version=3.5.1(998)
+#!homepage=https://github.com/Dragonzsl/loon-plugins
+#!icon=https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_95070ae7626f.png
+#!date=2026-10-02 13:57:49
+
+[Script]
+generic then script("https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/4544b34f3088.js") with tag="入口落地查询", img_url="globe.asia.australia.system", timeout=10
+generic then script("https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/25ba0e7bee71.js") with tag="地理位置查询", img_url="location.circle.system", timeout=10
+generic then script("https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/assets/f51e39bc686f.js") with tag="节点解锁查询", img_url="play.circle.system", timeout=20
