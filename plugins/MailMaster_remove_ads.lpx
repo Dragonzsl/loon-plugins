@@ -1,5 +1,5 @@
 #!name=网易邮箱大师去广告
-#!desc=移除网易邮箱大师开屏广告、签到任务提醒，精简侧拉抽屉和我的页面。
+#!desc=移除开屏/广告/会员推广，精简侧拉抽屉与我的页面，关闭文件、AI助理、待办入口只保留邮件和我的。
 #!openUrl=https://apps.apple.com/app/id897003024
 #!tag=去广告
 #!system=
@@ -7,14 +7,16 @@
 #!loon_version=3.5.1(998)
 #!homepage=https://github.com/Dragonzsl/loon-plugins
 #!icon=https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_fda6760ddef1.png
-#!date=2026-10-02 13:57:49
+#!date=2026-12-25 18:30:00
 
 [Rewrite]
 request if ${url} ~= /^https:\/\/appconf\.mail\.163\.com\/mailmaster\/api\/http\/urlConfig\.do$/i then reject_dict(200)
 
-response if ${url} ~= /^https:\/\/appconf\.mail\.163\.com\/mailmaster\/api\/page\/v2\/conf\.do$/i then response.json.delete(["data.functionOperatorInfoList", "data.memberOperator", "data.activityTabInfoList"])
+response if ${url} ~= /^https:\/\/appconf\.mail\.163\.com\/mailmaster\/api\/page\/v2\/conf\.do$/i then response.json.delete(["data.functionOperatorInfoList", "data.memberOperator", "data.activityTabInfoList", "data.masterOperatorList", "data.masterLoginGuideList"])
 
 response if ${url} ~= /^https:\/\/appconf\.mail\.163\.com\/mailmaster\/api\/config\/function\.do$/i then response.json.jq(".data.config[] |= if .result.tools then .result.tools |= map(select(.name == \"邮件追踪\" or .name == \"替身邮箱\")) else . end | del(.data.config[] | select(.functionName == \"Function-AD\"))")
+
+response if ${url} ~= /^https:\/\/appconf\.mail\.163\.com\/mailmaster\/api\/config\/function\.do$/i then response.json.jq(".data.config[] |= if .functionName == \"Function-AI-AssistantNew\" then (.result.enable = false | .result.tabEnable = false | .result.listEnable = false | .result.unreadAiEnable = false | .result.readToolEnable = false | .result.writeEnable = false | .result.attachEnable = false | .result.audioEnable = false | .result.readTipEnable = false) elif (.functionName == \"Function-AI-Assistant\" or .functionName == \"Function-AI-AssistanteGuide\" or .functionName == \"Function-Ai-Classify-Manual\" or .functionName == \"Function-Task-Center\" or .functionName == \"Function-File-Center\") then (.result.enable = false) elif (.functionName == \"Function-Ai-Search\") then (.result.searchEnable = false) else . end")
 
 request if ${url} ~= /^https:\/\/dashi\.163\.com\/task-center-api\/fapi\/task\/list$/i then reject_dict(200)
 
