@@ -1,5 +1,5 @@
 #!name=酷安去广告
-#!desc=过滤酷安广告
+#!desc=过滤酷安广告与推广卡片，精简相关推荐、搜索热榜和我的页常见问题链接
 #!openUrl=https://apps.apple.com/app/id1422581869
 #!tag=去广告
 #!system=
@@ -7,22 +7,26 @@
 #!loon_version=3.5.1(998)
 #!homepage=https://github.com/Dragonzsl/loon-plugins
 #!icon=https://raw.githubusercontent.com/Dragonzsl/loon-plugins/main/icons/icon_aed3b7f61287.png
-#!date=2026-10-02 13:57:49
+#!date=2026-12-25 19:00:00
 
 [Rewrite]
 request if ${url} ~= /^https:\/\/api\.coolapk\.com\/v6\/search\?.*type=hotSearch/i then reject_dict(200)
 
-response if ${url} ~= /^https:\/\/api\.coolapk\.com\/v6\/feed\/detail\?/i then response.json.jq(".data.hotReplyRows |= if . then map(select(.id?)) else . end | .data.topReplyRows |= if . then map(select(.id?)) else . end | reduce (\"detailSponsorCard\", \"include_goods\", \"include_goods_ids\") as $key (.; .data[$key]=[])")
+response if ${url} ~= /^https:\/\/api\.coolapk\.com\/v6\/feed\/detail\?/i then response.json.jq("def ad: type == \"object\" and (((.entityTemplate? // \"\") as $t | (([\"sponsorCard\",\"sponsorCardV2\",\"sponsorCardV3\",\"feedSponsorCard\",\"feedAdCard\",\"adCard\",\"splashAdCard\",\"sponsorForFeedDetail\",\"feedDetailReplySponsorCard\",\"feedRecommendListCard\"] | index($t)) != null)) or ((.entityType? // \"\") as $e | (([\"ad\",\"advertisement\",\"splashAd\"] | index($e)) != null)));\ndef prune: if type == \"array\" then map(select(ad | not) | prune) elif type == \"object\" then map_values(prune) else . end;\nif type == \"object\" then (prune | if (.data | type) == \"object\" then .data |= (.detailSponsorCard = [] | .include_goods = [] | .include_goods_ids = [] | .relatedData = []) else . end) else . end")
 
-response if ${url} ~= /^https:\/\/api\.coolapk\.com\/v6\/feed\/replyList/i then response.json.jq("if .data? and ((.data | type) == \"array\") and (.data | length > 0) then .data |= map(select(.id?)) else . end")
+response if ${url} ~= /^https:\/\/api\.coolapk\.com\/v6\/feed\/replyList/i then response.json.jq("def ad: type == \"object\" and (((.entityTemplate? // \"\") as $t | (([\"sponsorCard\",\"sponsorCardV2\",\"sponsorCardV3\",\"feedSponsorCard\",\"feedAdCard\",\"adCard\",\"splashAdCard\",\"sponsorForFeedDetail\",\"feedDetailReplySponsorCard\",\"feedRecommendListCard\"] | index($t)) != null)) or ((.entityType? // \"\") as $e | (([\"ad\",\"advertisement\",\"splashAd\"] | index($e)) != null)));\ndef prune: if type == \"array\" then map(select(ad | not) | prune) elif type == \"object\" then map_values(prune) else . end;\nprune")
 
-response if ${url} ~= /^https:\/\/api\.coolapk\.com\/v6\/main\/dataList/i then response.json.jq(".data |= (if (type==\"array\" and length>0) then map(select((.entityTemplate!=\"sponsorCard\") and (.title!=\"精选配件\"))) else . end)")
+response if ${url} ~= /^https:\/\/api\.coolapk\.com\/v6\/main\/dataList/i then response.json.jq("def ad: type == \"object\" and (((.entityTemplate? // \"\") as $t | (([\"sponsorCard\",\"sponsorCardV2\",\"sponsorCardV3\",\"feedSponsorCard\",\"feedAdCard\",\"adCard\",\"splashAdCard\",\"sponsorForFeedDetail\",\"feedDetailReplySponsorCard\",\"feedRecommendListCard\"] | index($t)) != null)) or ((.entityType? // \"\") as $e | (([\"ad\",\"advertisement\",\"splashAd\"] | index($e)) != null)));\ndef prune: if type == \"array\" then map(select(ad | not) | prune) elif type == \"object\" then map_values(prune) else . end;\nif type == \"object\" then (prune | if (.data | type) == \"array\" then .data |= map(select(((.title? // \"\") | test(\"精选配件|流量\")) | not)) else . end) else . end")
 
-response if ${url} ~= /^https:\/\/api\.coolapk\.com\/v6\/page\/dataList/i then response.json.jq("if (.data | length > 0) then .data |= map(select((.title? != \"酷安热搜\") and (.entityTemplate? != \"imageScaleCard\") and (.entityTemplate? != \"sponsorCard\"))) else . end")
+response if ${url} ~= /^https:\/\/api\.coolapk\.com\/v6\/page\/dataList/i then response.json.jq("def ad: type == \"object\" and (((.entityTemplate? // \"\") as $t | (([\"sponsorCard\",\"sponsorCardV2\",\"sponsorCardV3\",\"feedSponsorCard\",\"feedAdCard\",\"adCard\",\"splashAdCard\",\"sponsorForFeedDetail\",\"feedDetailReplySponsorCard\",\"feedRecommendListCard\"] | index($t)) != null)) or ((.entityType? // \"\") as $e | (([\"ad\",\"advertisement\",\"splashAd\"] | index($e)) != null)));\ndef prune: if type == \"array\" then map(select(ad | not) | prune) elif type == \"object\" then map_values(prune) else . end;\nif type == \"object\" then (prune | if (.data | type) == \"array\" then .data |= map(select(((.title? // \"\") != \"酷安热搜\") and (.entityTemplate? != \"imageScaleCard\"))) else . end) else . end")
 
-response if ${url} ~= /^https:\/\/api\.coolapk\.com\/v6\/main\/indexV8/i then response.json.jq(".data |= (if length > 0 then map(select((.entityTemplate != \"sponsorCard\") and ([8639,29349,33006,32557] | index(.entityId) | not) and ((.title // \"\" | test(\"值得买|红包\")) | not))) else . end)")
+response if ${url} ~= /^https:\/\/api\.coolapk\.com\/v6\/main\/indexV8/i then response.json.jq("def ad: type == \"object\" and (((.entityTemplate? // \"\") as $t | (([\"sponsorCard\",\"sponsorCardV2\",\"sponsorCardV3\",\"feedSponsorCard\",\"feedAdCard\",\"adCard\",\"splashAdCard\",\"sponsorForFeedDetail\",\"feedDetailReplySponsorCard\",\"feedRecommendListCard\"] | index($t)) != null)) or ((.entityType? // \"\") as $e | (([\"ad\",\"advertisement\",\"splashAd\"] | index($e)) != null)));\ndef prune: if type == \"array\" then map(select(ad | not) | prune) elif type == \"object\" then map_values(prune) else . end;\nif type == \"object\" then (prune | if (.data | type) == \"array\" then .data |= map(select((.entityId? as $id | (([8639,28621,29349,33006,32557] | index($id)) == null)) and (((.title? // \"\") | test(\"值得买|红包\")) | not))) else . end) else . end")
 
-response if ${url} ~= /^https:\/\/api\.coolapk\.com\/v6\/main\/init/i then response.json.jq(".data |= map(select(.entityId? | [944,945,6390] | index(.) | not) | if .entityId == 20131 then .entities |= map(select(.title != \"酷品\")) else . end)")
+response if ${url} ~= /^https:\/\/api\.coolapk\.com\/v6\/main\/init/i then response.json.jq("def ad: type == \"object\" and (((.entityTemplate? // \"\") as $t | (([\"sponsorCard\",\"sponsorCardV2\",\"sponsorCardV3\",\"feedSponsorCard\",\"feedAdCard\",\"adCard\",\"splashAdCard\",\"sponsorForFeedDetail\",\"feedDetailReplySponsorCard\",\"feedRecommendListCard\"] | index($t)) != null)) or ((.entityType? // \"\") as $e | (([\"ad\",\"advertisement\",\"splashAd\"] | index($e)) != null)));\ndef prune: if type == \"array\" then map(select(ad | not) | prune) elif type == \"object\" then map_values(prune) else . end;\nif type == \"object\" then (prune | if (.data | type) == \"array\" then .data |= map(select((.entityId? as $id | (([944,945,6390] | index($id)) == null))) | if .entityId? == 20131 and ((.entities | type) == \"array\") then .entities |= map(select((.title? // \"\") != \"酷品\")) else . end) else . end) else . end")
+
+response if ${url} ~= /^https:\/\/api\.coolapk\.com\/v6\/search(?:\?|$)/i then response.json.jq("def hot: type == \"object\" and ((((.entityTemplate? // \"\") as $t | (([\"hotSearch\",\"searchHotListCard\"] | index($t)) != null)) or (((.entityTemplate? // \"\") == \"capsuleListCard\") and (((.url? // \"\") | contains(\"contentEntityType=hotSearch\"))))));\ndef pruneHot: if type == \"array\" then map(select(hot | not) | pruneHot) elif type == \"object\" then map_values(pruneHot) else . end;\nif type == \"object\" then (pruneHot) else . end")
+
+response if ${url} ~= /^https:\/\/api\.coolapk\.com\/v6\/account\/loadConfig\?.*key=my_page_card_config/i then response.json.jq("if type == \"object\" then (if (.data | type) == \"array\" then .data |= map(select(.entityTemplate? != \"textLinkListCard\") | if (.entities | type) == \"array\" then .entities |= map(select(.entityType? != \"textLink\")) else . end) else . end) else . end")
 
 [MitM]
 hostname=api.coolapk.com
